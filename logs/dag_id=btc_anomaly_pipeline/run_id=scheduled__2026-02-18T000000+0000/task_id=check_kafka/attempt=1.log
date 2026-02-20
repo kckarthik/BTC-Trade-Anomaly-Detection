@@ -1,0 +1,68 @@
+[2026-02-19T11:25:37.547+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: btc_anomaly_pipeline.check_kafka scheduled__2026-02-18T00:00:00+00:00 [queued]>
+[2026-02-19T11:25:37.559+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: btc_anomaly_pipeline.check_kafka scheduled__2026-02-18T00:00:00+00:00 [queued]>
+[2026-02-19T11:25:37.562+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 3
+[2026-02-19T11:25:37.590+0000] {taskinstance.py:2191} INFO - Executing <Task(BashOperator): check_kafka> on 2026-02-18 00:00:00+00:00
+[2026-02-19T11:25:37.597+0000] {standard_task_runner.py:60} INFO - Started process 170 to run task
+[2026-02-19T11:25:37.602+0000] {standard_task_runner.py:87} INFO - Running: ['airflow', 'tasks', 'run', 'btc_anomaly_pipeline', 'check_kafka', 'scheduled__2026-02-18T00:00:00+00:00', '--job-id', '2', '--raw', '--subdir', 'DAGS_FOLDER/btc_pipeline_dag.py', '--cfg-path', '/tmp/tmp1v9b7pht']
+[2026-02-19T11:25:37.605+0000] {standard_task_runner.py:88} INFO - Job 2: Subtask check_kafka
+[2026-02-19T11:25:37.743+0000] {task_command.py:423} INFO - Running <TaskInstance: btc_anomaly_pipeline.check_kafka scheduled__2026-02-18T00:00:00+00:00 [running]> on host 0516cd8b1976
+[2026-02-19T11:25:37.946+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='btc-pipeline' AIRFLOW_CTX_DAG_ID='btc_anomaly_pipeline' AIRFLOW_CTX_TASK_ID='check_kafka' AIRFLOW_CTX_EXECUTION_DATE='2026-02-18T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-02-18T00:00:00+00:00'
+[2026-02-19T11:25:37.948+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-02-19T11:25:37.951+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python3 -c "\nfrom confluent_kafka.admin import AdminClient\nclient = AdminClient({\'bootstrap.servers\': \'kafka:29092\'})\nmeta = client.list_topics(timeout=10)\nprint(\'Kafka OK. Topics:\', list(meta.topics.keys()))\n" ']
+[2026-02-19T11:25:37.983+0000] {subprocess.py:86} INFO - Output:
+[2026-02-19T11:25:39.186+0000] {subprocess.py:93} INFO - Kafka OK. Topics: ['btc-ticks']
+[2026-02-19T11:25:39.193+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-02-19T11:25:39.276+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=btc_anomaly_pipeline, task_id=check_kafka, execution_date=20260218T000000, start_date=20260219T112537, end_date=20260219T112539
+[2026-02-19T11:25:39.466+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-02-19T11:25:39.519+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-02-19T14:21:05.306+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: btc_anomaly_pipeline.check_kafka scheduled__2026-02-18T00:00:00+00:00 [queued]>
+[2026-02-19T14:21:05.317+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: btc_anomaly_pipeline.check_kafka scheduled__2026-02-18T00:00:00+00:00 [queued]>
+[2026-02-19T14:21:05.317+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 3
+[2026-02-19T14:21:05.378+0000] {taskinstance.py:2191} INFO - Executing <Task(BashOperator): check_kafka> on 2026-02-18 00:00:00+00:00
+[2026-02-19T14:21:05.385+0000] {standard_task_runner.py:60} INFO - Started process 170 to run task
+[2026-02-19T14:21:05.391+0000] {standard_task_runner.py:87} INFO - Running: ['airflow', 'tasks', 'run', 'btc_anomaly_pipeline', 'check_kafka', 'scheduled__2026-02-18T00:00:00+00:00', '--job-id', '2', '--raw', '--subdir', 'DAGS_FOLDER/btc_pipeline_dag.py', '--cfg-path', '/tmp/tmplqiamzbj']
+[2026-02-19T14:21:05.402+0000] {standard_task_runner.py:88} INFO - Job 2: Subtask check_kafka
+[2026-02-19T14:21:05.663+0000] {task_command.py:423} INFO - Running <TaskInstance: btc_anomaly_pipeline.check_kafka scheduled__2026-02-18T00:00:00+00:00 [running]> on host 28f0f0d8c15a
+[2026-02-19T14:21:05.895+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='btc-pipeline' AIRFLOW_CTX_DAG_ID='btc_anomaly_pipeline' AIRFLOW_CTX_TASK_ID='check_kafka' AIRFLOW_CTX_EXECUTION_DATE='2026-02-18T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-02-18T00:00:00+00:00'
+[2026-02-19T14:21:06.741+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-02-19T14:21:06.744+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python3 -c "\nfrom confluent_kafka.admin import AdminClient\nclient = AdminClient({\'bootstrap.servers\': \'kafka:29092\'})\nmeta = client.list_topics(timeout=10)\nprint(\'Kafka OK. Topics:\', list(meta.topics.keys()))\n" ']
+[2026-02-19T14:21:06.819+0000] {subprocess.py:86} INFO - Output:
+[2026-02-19T14:21:10.326+0000] {subprocess.py:93} INFO - Kafka OK. Topics: []
+[2026-02-19T14:21:10.390+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-02-19T14:21:10.511+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=btc_anomaly_pipeline, task_id=check_kafka, execution_date=20260218T000000, start_date=20260219T142105, end_date=20260219T142110
+[2026-02-19T14:21:10.603+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-02-19T14:21:10.639+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-02-19T15:16:04.662+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: btc_anomaly_pipeline.check_kafka scheduled__2026-02-18T00:00:00+00:00 [queued]>
+[2026-02-19T15:16:04.677+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: btc_anomaly_pipeline.check_kafka scheduled__2026-02-18T00:00:00+00:00 [queued]>
+[2026-02-19T15:16:04.678+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 3
+[2026-02-19T15:16:04.742+0000] {taskinstance.py:2191} INFO - Executing <Task(BashOperator): check_kafka> on 2026-02-18 00:00:00+00:00
+[2026-02-19T15:16:04.755+0000] {standard_task_runner.py:60} INFO - Started process 170 to run task
+[2026-02-19T15:16:04.779+0000] {standard_task_runner.py:87} INFO - Running: ['airflow', 'tasks', 'run', 'btc_anomaly_pipeline', 'check_kafka', 'scheduled__2026-02-18T00:00:00+00:00', '--job-id', '2', '--raw', '--subdir', 'DAGS_FOLDER/btc_pipeline_dag.py', '--cfg-path', '/tmp/tmp0x39ltgs']
+[2026-02-19T15:16:04.792+0000] {standard_task_runner.py:88} INFO - Job 2: Subtask check_kafka
+[2026-02-19T15:16:05.127+0000] {task_command.py:423} INFO - Running <TaskInstance: btc_anomaly_pipeline.check_kafka scheduled__2026-02-18T00:00:00+00:00 [running]> on host 9092449c888a
+[2026-02-19T15:16:05.521+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='btc-pipeline' AIRFLOW_CTX_DAG_ID='btc_anomaly_pipeline' AIRFLOW_CTX_TASK_ID='check_kafka' AIRFLOW_CTX_EXECUTION_DATE='2026-02-18T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-02-18T00:00:00+00:00'
+[2026-02-19T15:16:05.525+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-02-19T15:16:05.529+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python3 -c "\nfrom confluent_kafka.admin import AdminClient\nclient = AdminClient({\'bootstrap.servers\': \'kafka:29092\'})\nmeta = client.list_topics(timeout=10)\nprint(\'Kafka OK. Topics:\', list(meta.topics.keys()))\n" ']
+[2026-02-19T15:16:05.653+0000] {subprocess.py:86} INFO - Output:
+[2026-02-19T15:16:09.031+0000] {subprocess.py:93} INFO - Kafka OK. Topics: []
+[2026-02-19T15:16:09.043+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-02-19T15:16:09.170+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=btc_anomaly_pipeline, task_id=check_kafka, execution_date=20260218T000000, start_date=20260219T151604, end_date=20260219T151609
+[2026-02-19T15:16:09.266+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-02-19T15:16:09.315+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-02-19T15:53:11.722+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: btc_anomaly_pipeline.check_kafka scheduled__2026-02-18T00:00:00+00:00 [queued]>
+[2026-02-19T15:53:11.734+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: btc_anomaly_pipeline.check_kafka scheduled__2026-02-18T00:00:00+00:00 [queued]>
+[2026-02-19T15:53:11.735+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 3
+[2026-02-19T15:53:11.856+0000] {taskinstance.py:2191} INFO - Executing <Task(BashOperator): check_kafka> on 2026-02-18 00:00:00+00:00
+[2026-02-19T15:53:11.875+0000] {standard_task_runner.py:60} INFO - Started process 171 to run task
+[2026-02-19T15:53:12.076+0000] {standard_task_runner.py:87} INFO - Running: ['airflow', 'tasks', 'run', 'btc_anomaly_pipeline', 'check_kafka', 'scheduled__2026-02-18T00:00:00+00:00', '--job-id', '2', '--raw', '--subdir', 'DAGS_FOLDER/btc_pipeline_dag.py', '--cfg-path', '/tmp/tmpobnvlzpp']
+[2026-02-19T15:53:12.115+0000] {standard_task_runner.py:88} INFO - Job 2: Subtask check_kafka
+[2026-02-19T15:53:12.683+0000] {task_command.py:423} INFO - Running <TaskInstance: btc_anomaly_pipeline.check_kafka scheduled__2026-02-18T00:00:00+00:00 [running]> on host 7608a5b60252
+[2026-02-19T15:53:13.168+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='btc-pipeline' AIRFLOW_CTX_DAG_ID='btc_anomaly_pipeline' AIRFLOW_CTX_TASK_ID='check_kafka' AIRFLOW_CTX_EXECUTION_DATE='2026-02-18T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-02-18T00:00:00+00:00'
+[2026-02-19T15:53:13.173+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-02-19T15:53:13.177+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'python3 -c "\nfrom confluent_kafka.admin import AdminClient\nclient = AdminClient({\'bootstrap.servers\': \'kafka:29092\'})\nmeta = client.list_topics(timeout=10)\nprint(\'Kafka OK. Topics:\', list(meta.topics.keys()))\n" ']
+[2026-02-19T15:53:13.229+0000] {subprocess.py:86} INFO - Output:
+[2026-02-19T15:53:15.346+0000] {subprocess.py:93} INFO - Kafka OK. Topics: []
+[2026-02-19T15:53:15.548+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-02-19T15:53:15.739+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=btc_anomaly_pipeline, task_id=check_kafka, execution_date=20260218T000000, start_date=20260219T155311, end_date=20260219T155315
+[2026-02-19T15:53:15.996+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-02-19T15:53:16.072+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check

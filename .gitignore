@@ -1,0 +1,18 @@
+# Runtime — generated, never commit
+logs/
+model/*.pkl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
