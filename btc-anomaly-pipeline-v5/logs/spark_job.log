@@ -1,0 +1,912 @@
+2026-02-19 11:24:33,074 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 11:24:34,107 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 11:24:34,108 [WARNING] spark_job - Scaler not found (1/12), waiting...
+2026-02-19 11:24:44,107 [WARNING] spark_job - Scaler not found (2/12), waiting...
+2026-02-19 11:24:54,112 [WARNING] spark_job - Scaler not found (3/12), waiting...
+2026-02-19 11:25:04,116 [WARNING] spark_job - Scaler not found (4/12), waiting...
+2026-02-19 11:25:14,116 [WARNING] spark_job - Scaler not found (5/12), waiting...
+2026-02-19 11:25:24,120 [WARNING] spark_job - Scaler not found (6/12), waiting...
+2026-02-19 11:25:34,137 [WARNING] spark_job - Scaler not found (7/12), waiting...
+2026-02-19 11:25:44,136 [WARNING] spark_job - Scaler not found (8/12), waiting...
+2026-02-19 11:25:54,139 [WARNING] spark_job - Scaler not found (9/12), waiting...
+2026-02-19 11:26:04,142 [WARNING] spark_job - Scaler not found (10/12), waiting...
+2026-02-19 11:26:14,142 [WARNING] spark_job - Scaler not found (11/12), waiting...
+2026-02-19 11:26:24,145 [WARNING] spark_job - Scaler not found (12/12), waiting...
+2026-02-19 11:26:34,148 [ERROR] spark_job - Scaler not found. Exiting.
+2026-02-19 11:26:50,819 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 11:26:50,878 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 11:26:50,880 [WARNING] spark_job - Scaler not found (1/12), waiting...
+2026-02-19 11:27:00,882 [WARNING] spark_job - Scaler not found (2/12), waiting...
+2026-02-19 11:27:10,882 [WARNING] spark_job - Scaler not found (3/12), waiting...
+2026-02-19 11:27:20,885 [WARNING] spark_job - Scaler not found (4/12), waiting...
+2026-02-19 11:27:30,888 [WARNING] spark_job - Scaler not found (5/12), waiting...
+2026-02-19 11:27:40,890 [WARNING] spark_job - Scaler not found (6/12), waiting...
+2026-02-19 11:27:50,894 [WARNING] spark_job - Scaler not found (7/12), waiting...
+2026-02-19 11:28:00,900 [WARNING] spark_job - Scaler not found (8/12), waiting...
+2026-02-19 11:28:10,900 [WARNING] spark_job - Scaler not found (9/12), waiting...
+2026-02-19 11:28:20,902 [WARNING] spark_job - Scaler not found (10/12), waiting...
+2026-02-19 11:28:30,905 [WARNING] spark_job - Scaler not found (11/12), waiting...
+2026-02-19 11:28:40,905 [WARNING] spark_job - Scaler not found (12/12), waiting...
+2026-02-19 11:28:50,909 [ERROR] spark_job - Scaler not found. Exiting.
+2026-02-19 11:28:53,962 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 11:28:53,974 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 11:28:53,975 [WARNING] spark_job - Scaler not found (1/12), waiting...
+2026-02-19 11:29:03,979 [WARNING] spark_job - Scaler not found (2/12), waiting...
+2026-02-19 11:29:13,980 [WARNING] spark_job - Scaler not found (3/12), waiting...
+2026-02-19 11:29:23,984 [WARNING] spark_job - Scaler not found (4/12), waiting...
+2026-02-19 11:29:33,986 [WARNING] spark_job - Scaler not found (5/12), waiting...
+2026-02-19 11:29:43,987 [WARNING] spark_job - Scaler not found (6/12), waiting...
+2026-02-19 11:29:53,991 [WARNING] spark_job - Scaler not found (7/12), waiting...
+2026-02-19 11:30:03,996 [WARNING] spark_job - Scaler not found (8/12), waiting...
+2026-02-19 11:30:13,997 [WARNING] spark_job - Scaler not found (9/12), waiting...
+2026-02-19 11:30:23,999 [WARNING] spark_job - Scaler not found (10/12), waiting...
+2026-02-19 11:30:34,002 [WARNING] spark_job - Scaler not found (11/12), waiting...
+2026-02-19 11:30:44,002 [WARNING] spark_job - Scaler not found (12/12), waiting...
+2026-02-19 11:30:54,004 [ERROR] spark_job - Scaler not found. Exiting.
+2026-02-19 11:31:02,465 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 11:31:02,484 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 11:31:02,486 [WARNING] spark_job - Scaler not found (1/12), waiting...
+2026-02-19 11:31:12,486 [WARNING] spark_job - Scaler not found (2/12), waiting...
+2026-02-19 11:31:22,490 [WARNING] spark_job - Scaler not found (3/12), waiting...
+2026-02-19 11:31:32,492 [WARNING] spark_job - Scaler not found (4/12), waiting...
+2026-02-19 11:31:42,493 [WARNING] spark_job - Scaler not found (5/12), waiting...
+2026-02-19 11:31:52,497 [WARNING] spark_job - Scaler not found (6/12), waiting...
+2026-02-19 11:32:02,501 [WARNING] spark_job - Scaler not found (7/12), waiting...
+2026-02-19 11:32:12,499 [WARNING] spark_job - Scaler not found (8/12), waiting...
+2026-02-19 11:32:22,502 [WARNING] spark_job - Scaler not found (9/12), waiting...
+2026-02-19 11:32:32,505 [WARNING] spark_job - Scaler not found (10/12), waiting...
+2026-02-19 11:32:42,507 [WARNING] spark_job - Scaler not found (11/12), waiting...
+2026-02-19 11:32:53,221 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 11:32:53,223 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:32:53,388 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:33:03,390 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:33:03,451 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:33:13,449 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:33:13,471 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:33:23,472 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:33:23,526 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:33:33,528 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:33:33,547 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:33:43,546 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:33:43,571 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:33:53,573 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:33:53,592 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:34:03,593 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:34:03,616 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:34:13,614 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:34:13,633 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:34:23,635 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:34:23,657 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:34:33,658 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:34:33,674 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:34:43,674 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:34:43,692 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:34:53,694 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 11:34:58,077 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 11:34:58,087 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 11:34:58,613 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 11:34:58,615 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:34:58,651 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:35:08,650 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:35:08,676 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:35:18,677 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:35:18,702 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:35:28,703 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:35:28,721 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:35:38,720 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:35:38,742 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:35:48,744 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:35:48,765 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:35:58,768 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:35:58,793 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:36:08,793 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:36:08,813 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:36:18,814 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:36:18,832 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:36:28,833 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:36:28,860 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:36:38,860 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:36:38,879 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:36:48,881 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:36:48,898 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:36:58,900 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 11:37:01,592 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 11:37:01,602 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 11:37:02,048 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 11:37:02,050 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:37:02,081 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:37:12,081 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:37:12,126 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:37:22,127 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:37:22,145 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:37:32,147 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:37:32,167 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:37:42,166 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:37:42,187 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:37:52,189 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:37:52,210 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:38:02,211 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:38:02,238 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:38:12,237 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:38:12,260 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:38:22,263 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:38:22,284 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:38:32,286 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:38:32,304 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:38:42,304 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:38:42,321 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:38:52,322 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:38:52,346 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:39:02,348 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 11:39:05,037 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 11:39:05,048 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 11:39:05,482 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 11:39:05,483 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:39:05,516 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:39:15,517 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:39:15,538 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:39:25,539 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:39:25,565 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:39:35,565 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:39:35,593 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:39:45,595 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:39:45,612 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:39:55,614 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:39:55,631 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:40:05,630 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:40:05,646 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:40:15,649 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:40:15,679 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:40:25,681 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:40:25,700 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:40:35,698 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:40:35,720 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:40:45,721 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:40:45,745 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:40:55,747 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:40:55,764 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:41:05,764 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 11:41:08,697 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 11:41:08,709 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 11:41:09,181 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 11:41:09,182 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:41:09,218 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:41:19,220 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:41:19,243 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:41:29,245 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:41:29,262 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:41:39,261 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:41:39,287 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:41:49,289 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:41:49,319 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:41:59,321 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:41:59,342 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:42:09,341 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:42:09,367 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:42:19,368 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:42:19,393 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:42:29,395 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:42:29,417 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:42:39,417 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:42:39,438 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:42:49,440 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:42:49,454 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:42:59,455 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:42:59,474 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:43:09,473 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 11:43:12,156 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 11:43:12,171 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 11:43:12,611 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 11:43:12,612 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:43:12,644 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:43:22,646 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:43:22,666 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:43:32,668 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:43:32,687 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:43:42,686 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:43:42,706 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:43:52,708 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:43:52,735 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:44:02,737 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:44:02,761 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:44:12,761 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:44:12,776 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:44:22,778 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:44:22,800 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:44:32,802 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:44:32,823 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:44:42,822 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:44:42,844 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:44:52,846 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:44:52,861 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:45:02,863 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:45:02,878 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:45:12,878 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 11:45:15,724 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 11:45:15,740 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 11:45:16,423 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 11:45:16,426 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:45:16,470 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:45:26,473 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:45:26,493 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:45:36,493 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:45:36,514 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:45:46,516 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:45:46,535 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:45:56,537 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:45:56,557 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:46:06,553 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:46:06,579 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:46:16,580 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:46:16,600 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:46:26,602 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:46:26,631 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:46:36,635 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:46:36,658 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:46:46,660 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:46:46,682 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:46:56,684 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:46:56,707 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:47:06,707 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:47:06,727 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:47:16,728 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 11:47:19,331 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 11:47:19,341 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 11:47:19,815 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 11:47:19,816 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:47:19,840 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:47:29,842 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:47:29,868 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:49:16,245 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:49:33,515 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:49:43,519 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:49:44,579 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:49:54,582 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:49:55,276 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:50:05,278 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:50:05,297 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:50:15,297 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:50:15,334 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:50:25,336 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:50:25,360 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:50:35,362 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:50:35,381 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:50:45,382 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:50:45,404 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:50:55,405 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:50:55,423 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:51:05,424 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:51:05,456 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:51:15,456 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 11:51:21,950 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 11:51:21,978 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 11:51:22,958 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 11:51:22,960 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:51:23,006 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:51:33,007 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:51:33,030 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:51:43,031 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:51:43,052 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:51:53,054 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:51:53,070 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:52:03,072 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:52:03,091 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:52:13,089 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:52:13,116 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:52:23,118 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:52:23,132 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:52:33,134 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:52:33,157 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:52:43,156 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:52:43,173 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:52:53,174 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:52:53,197 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:53:03,199 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:53:03,228 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:53:13,229 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:53:13,260 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:53:23,262 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 11:53:26,321 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 11:53:26,334 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 11:53:26,811 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 11:53:26,812 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:53:26,841 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:53:36,843 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:53:36,871 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:53:46,870 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:53:46,889 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:53:56,891 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:53:56,921 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:54:06,924 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:54:06,944 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:54:16,944 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:54:16,960 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:54:26,961 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:54:26,988 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 11:54:36,990 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 11:54:37,047 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:14:05,723 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:14:24,962 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:14:34,962 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:14:35,972 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:14:45,974 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:14:47,823 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:14:57,825 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:14:57,954 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:15:07,959 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 12:15:11,692 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 12:15:11,706 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 12:15:12,227 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 12:15:12,228 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:15:12,268 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:15:22,269 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:15:22,288 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:15:32,288 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:15:32,314 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:15:42,316 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:15:42,340 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:15:52,342 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:15:52,364 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:16:02,364 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:16:02,384 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:16:12,386 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:16:12,405 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:16:22,406 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:16:22,430 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:16:32,430 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:16:32,449 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:16:42,450 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:16:42,469 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:16:52,472 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:16:52,497 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:17:02,497 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:17:02,519 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:17:12,520 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 12:17:15,748 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 12:17:15,759 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 12:17:16,289 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 12:17:16,291 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:17:16,331 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:17:26,332 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:17:26,356 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:17:36,355 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:17:36,375 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:17:46,376 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:17:46,402 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:17:56,404 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:17:56,427 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:18:06,426 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:18:06,448 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:18:16,450 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:18:16,468 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:18:26,470 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:18:26,492 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:18:36,492 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:18:36,515 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:18:46,517 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:18:46,540 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:18:56,543 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:18:56,562 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:19:06,561 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:19:06,585 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:19:16,586 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 12:19:19,873 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 12:19:19,887 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 12:19:20,457 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 12:19:20,459 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:19:20,507 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:19:30,508 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:19:30,528 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:19:40,529 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:19:40,551 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:19:50,552 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:19:50,586 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:20:00,585 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:20:00,643 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:20:10,658 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:20:10,681 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:20:20,682 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:20:20,712 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:20:30,712 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:20:30,867 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:20:40,869 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:20:40,910 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:20:50,912 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:20:50,942 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:21:00,942 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:21:00,980 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:21:10,984 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:21:11,213 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:21:21,217 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 12:21:30,760 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 12:21:30,797 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 12:21:31,899 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 12:21:31,902 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:21:31,950 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:21:41,953 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:21:41,985 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:21:51,986 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:21:52,007 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:22:02,007 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:22:02,026 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:22:12,028 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:22:12,051 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:22:22,052 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:22:22,071 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:22:32,071 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:22:32,087 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:22:42,089 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:22:42,109 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:22:52,110 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:22:52,131 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:23:02,131 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:23:02,150 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:23:12,151 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:23:12,170 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:23:22,171 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:23:22,199 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:23:32,199 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 12:23:35,358 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 12:23:35,372 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 12:23:36,004 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 12:23:36,006 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:23:36,054 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:23:46,056 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:23:46,080 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:23:56,082 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:23:56,107 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:24:06,106 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:24:06,129 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:24:16,131 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:24:16,154 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:24:26,156 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:24:26,183 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:24:36,183 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:24:36,209 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:24:46,211 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:24:46,232 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:24:56,235 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:24:56,262 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:25:06,262 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:25:06,288 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:25:16,290 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:25:16,312 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:25:26,314 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:25:26,341 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:25:36,341 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 12:25:40,387 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 12:25:40,402 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 12:25:40,901 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 12:25:40,903 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:25:40,934 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:25:50,937 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:25:50,996 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:26:00,996 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:26:01,029 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:26:11,034 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:26:11,055 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:26:21,057 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:26:21,083 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:26:31,083 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:26:31,107 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:26:41,108 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:26:41,133 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:26:51,135 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:26:51,157 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:27:01,157 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:27:01,192 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:27:11,194 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:27:11,215 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:27:21,218 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:27:21,237 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:27:31,237 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:27:31,254 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:27:41,255 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 12:27:45,647 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 12:27:45,658 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 12:27:46,165 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 12:27:46,166 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:27:46,196 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:27:56,197 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:27:56,219 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:28:06,220 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:28:06,238 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:28:16,241 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:28:16,268 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:28:26,271 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:28:26,299 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:28:36,299 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:28:36,316 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:28:46,318 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:28:46,342 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:28:56,344 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:28:56,374 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:29:06,376 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:29:06,479 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:29:16,481 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:29:16,499 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:29:26,501 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:29:26,519 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:29:36,518 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:29:36,551 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:29:46,553 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 12:29:55,711 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 12:29:55,728 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 12:29:56,423 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 12:29:56,424 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:29:56,480 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:30:06,480 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:30:06,526 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:30:16,527 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:30:16,552 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:30:26,553 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:30:26,574 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:30:36,572 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:30:36,598 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 12:30:46,600 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 12:30:46,627 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/c4b568cb3e774987816cf8cec011d41e/artifacts/model/.'
+2026-02-19 13:36:48,790 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 13:36:48,870 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 13:36:49,409 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 13:36:49,411 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:36:49,685 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:36:59,687 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:36:59,799 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:37:09,802 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:37:09,827 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:37:19,827 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:37:19,846 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:37:29,847 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:37:29,875 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:37:39,877 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:37:39,894 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:37:49,894 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:37:49,914 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:37:59,915 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:37:59,939 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:38:09,941 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:38:09,961 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:38:19,960 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:38:19,987 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:38:29,992 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:38:30,019 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:38:40,022 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:38:40,039 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:38:50,038 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 13:38:55,445 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 13:38:55,460 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 13:38:56,122 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 13:38:56,124 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:38:56,169 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:39:06,171 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:39:06,195 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:39:16,197 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:39:16,222 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:39:26,221 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:39:26,249 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:39:36,251 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:39:36,280 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:39:46,281 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:39:46,317 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:39:56,316 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:39:56,343 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:40:06,346 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:40:06,379 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:40:16,382 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:40:16,411 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:40:26,411 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:40:26,439 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:40:36,442 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:40:36,481 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:40:46,483 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:40:46,510 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:40:56,509 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 13:40:59,358 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 13:40:59,370 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 13:40:59,835 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 13:40:59,836 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:40:59,868 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:41:09,870 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:41:09,913 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:41:19,913 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:41:19,944 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:41:29,946 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:41:29,972 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:41:39,973 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:41:40,011 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:41:50,013 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:41:50,042 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:42:00,047 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:42:00,079 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:42:10,081 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:42:10,108 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:42:20,108 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:42:20,131 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:42:30,133 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:42:30,155 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:42:40,157 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:42:40,182 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:42:50,180 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:42:50,206 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:43:00,208 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 13:43:12,468 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 13:43:12,478 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 13:43:13,062 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 13:43:13,063 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:43:17,110 [WARNING] urllib3.connectionpool - Retrying (Retry(total=4, connect=4, read=5, redirect=5, status=5)) after connection broken by 'NewConnectionError("HTTPConnection(host='mlflow', port=5000): Failed to establish a new connection: [Errno 111] Connection refused")': /api/2.0/mlflow/registered-models/get-latest-versions
+2026-02-19 13:43:21,228 [WARNING] urllib3.connectionpool - Retrying (Retry(total=3, connect=3, read=5, redirect=5, status=5)) after connection broken by 'NewConnectionError("HTTPConnection(host='mlflow', port=5000): Failed to establish a new connection: [Errno 111] Connection refused")': /api/2.0/mlflow/registered-models/get-latest-versions
+2026-02-19 13:43:29,984 [WARNING] urllib3.connectionpool - Retrying (Retry(total=2, connect=2, read=5, redirect=5, status=5)) after connection broken by 'NewConnectionError("HTTPConnection(host='mlflow', port=5000): Failed to establish a new connection: [Errno 111] Connection refused")': /api/2.0/mlflow/registered-models/get-latest-versions
+2026-02-19 13:43:31,954 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:43:41,957 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:43:42,422 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:43:52,421 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:43:53,148 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:44:03,149 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:44:03,171 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:44:13,172 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:44:13,667 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:44:23,666 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:44:23,696 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:44:33,698 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:44:33,728 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:44:43,730 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:44:43,750 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:44:53,750 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:44:53,778 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:45:03,779 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:45:03,803 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:45:13,805 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:45:13,842 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:45:23,841 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:45:23,859 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:45:33,860 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 13:45:38,986 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 13:45:39,016 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 13:45:40,890 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 13:45:40,893 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:45:40,973 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:45:50,973 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:45:50,993 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:46:00,995 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:46:01,019 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:46:11,020 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:46:11,041 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:46:21,040 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:46:21,064 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:46:31,066 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:46:31,104 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:46:41,107 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:46:41,126 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:46:51,126 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:46:51,144 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:47:01,146 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:47:01,164 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:47:11,165 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:47:11,190 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:47:21,189 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:47:21,211 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:47:31,213 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:47:31,236 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:47:41,238 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 13:47:43,952 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 13:47:43,962 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 13:47:44,466 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 13:47:44,468 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:47:44,540 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:47:54,541 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:47:54,563 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:48:04,565 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:48:04,582 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:48:14,583 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:48:14,602 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:48:24,601 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:48:24,620 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:48:34,622 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:48:34,640 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:48:44,641 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:48:44,658 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:48:54,657 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:48:54,676 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:49:04,677 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:49:04,694 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:49:14,697 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:49:14,718 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:49:24,718 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:49:24,737 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:49:34,738 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:49:34,773 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:49:44,775 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 13:49:48,700 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 13:49:48,715 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 13:49:49,895 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 13:49:49,897 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:49:49,952 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:49:59,954 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:49:59,983 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:50:09,985 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:50:10,010 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:50:20,009 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:50:20,029 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:50:30,031 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:50:30,054 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:50:40,056 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:50:40,075 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:50:50,076 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:50:50,098 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:51:00,100 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:51:00,122 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:51:10,124 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:51:10,146 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:51:20,145 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:51:20,162 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:51:30,164 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:51:30,186 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:51:40,187 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:51:40,207 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:51:50,206 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 13:51:56,113 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 13:51:56,153 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 13:51:56,714 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 13:51:56,715 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:51:56,744 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:52:06,746 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:52:06,769 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:52:16,770 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:52:16,788 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:52:26,787 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:52:26,809 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:52:36,810 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:52:36,834 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:52:46,835 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:52:46,858 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:52:56,857 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:52:56,882 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:53:06,884 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:53:06,908 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:53:16,909 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:53:16,926 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:53:26,926 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:53:26,943 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:53:36,944 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:53:36,959 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:53:46,961 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:53:46,986 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:53:56,987 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 13:54:00,183 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 13:54:00,193 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 13:54:01,018 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 13:54:01,019 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:54:01,051 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:54:11,052 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:54:11,071 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:54:21,070 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:54:21,092 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:54:31,094 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:54:31,120 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:54:41,121 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:54:41,141 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:54:51,140 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:54:51,157 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:55:01,158 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:55:01,175 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:55:11,176 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:55:11,195 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:55:21,195 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:55:21,216 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:55:31,217 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:55:31,234 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:55:41,236 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:55:41,259 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:55:51,258 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:55:51,281 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:56:01,283 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 13:56:04,637 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 13:56:04,650 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 13:56:05,213 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 13:56:05,215 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:56:05,247 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:56:15,249 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:56:15,267 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:56:25,267 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:56:25,283 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:56:35,284 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:56:35,304 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:56:45,306 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:56:45,326 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:56:55,327 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:56:55,361 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:57:05,363 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:57:05,384 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:57:15,386 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:57:15,414 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:57:25,414 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:57:25,430 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:57:35,431 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:57:35,446 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:57:45,448 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:57:45,465 [WARNING] spark_job - Model not ready (11/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:57:55,464 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:57:55,489 [WARNING] spark_job - Model not ready (12/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:58:05,490 [ERROR] spark_job - Model could not be loaded from MLflow. Exiting.
+2026-02-19 13:58:08,259 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 13:58:08,268 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 13:58:08,707 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 13:58:08,709 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:58:08,738 [WARNING] spark_job - Model not ready (1/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:58:18,737 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:58:18,760 [WARNING] spark_job - Model not ready (2/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:58:28,762 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:58:28,788 [WARNING] spark_job - Model not ready (3/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:58:38,789 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:58:38,806 [WARNING] spark_job - Model not ready (4/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:58:48,806 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:58:48,828 [WARNING] spark_job - Model not ready (5/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:58:58,830 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:58:58,847 [WARNING] spark_job - Model not ready (6/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:59:08,849 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:59:08,899 [WARNING] spark_job - Model not ready (7/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:59:18,897 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:59:18,928 [WARNING] spark_job - Model not ready (8/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:59:28,930 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:59:29,015 [WARNING] spark_job - Model not ready (9/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:59:39,017 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:59:39,046 [WARNING] spark_job - Model not ready (10/12): No such file or directory: '/mlflow/artifacts/1/102721c102ef41c4ae727d6699af9cb9/artifacts/model/.'
+2026-02-19 13:59:49,048 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 13:59:50,676 [INFO] spark_job - MLflow model loaded successfully
+2026-02-19 13:59:50,684 [INFO] spark_job - Threshold: 0.7197 | Model: random_forest
+2026-02-19 13:59:50,916 [INFO] spark_job - Subscribed to Kafka: btc-ticks
+2026-02-19 14:00:51,411 [INFO] spark_job - Candle closed | open=66851.26 high=66874.39 low=65727.34 close=65924.73 volume=656.9373 ticks=42082
+2026-02-19 14:00:51,680 [INFO] spark_job - Candle #1 (timeout) | close=$65924.73 | score=0.0000 | anomaly=False | total=0
+2026-02-19 14:01:51,997 [INFO] spark_job - Candle closed | open=65930.23 high=65930.23 low=65930.23 close=65930.23 volume=0.0002 ticks=1
+2026-02-19 14:01:52,082 [INFO] spark_job - Candle #2 (timeout) | close=$65930.23 | score=0.0000 | anomaly=False | total=0
+2026-02-19 14:02:52,159 [INFO] spark_job - Candle closed | open=65932.01 high=65940.07 low=65864.83 close=65888.27 volume=3.8032 ticks=348
+2026-02-19 14:02:52,261 [INFO] spark_job - Candle #3 | close=$65888.27 | ticks=348 | score=0.0000 | anomaly=False | total=0
+2026-02-19 14:03:52,334 [INFO] spark_job - Candle closed | open=65888.85 high=65919.00 low=65876.87 close=65914.00 volume=3.2924 ticks=426
+2026-02-19 14:03:52,430 [INFO] spark_job - Candle #4 (timeout) | close=$65914.00 | score=0.0000 | anomaly=False | total=0
+2026-02-19 14:04:52,353 [INFO] spark_job - Candle closed | open=65915.98 high=65915.98 low=65802.60 close=65858.01 volume=10.2578 ticks=728
+2026-02-19 14:04:52,464 [INFO] spark_job - Candle #5 (timeout) | close=$65858.01 | score=0.0000 | anomaly=False | total=0
+2026-02-19 14:05:52,965 [INFO] spark_job - Candle closed | open=65858.01 high=65937.06 low=65820.44 close=65937.03 volume=20.7454 ticks=703
+2026-02-19 14:05:53,065 [INFO] spark_job - Candle #6 (timeout) | close=$65937.03 | score=0.0000 | anomaly=False | total=0
+2026-02-19 14:06:53,799 [INFO] spark_job - Candle closed | open=65937.03 high=65943.08 low=65852.79 close=65853.99 volume=3.2301 ticks=295
+2026-02-19 14:06:53,921 [INFO] spark_job - Candle #7 (timeout) | close=$65853.99 | score=0.0000 | anomaly=False | total=0
+2026-02-19 14:07:53,855 [INFO] spark_job - Candle closed | open=65857.00 high=65894.92 low=65849.77 close=65855.67 volume=4.4392 ticks=462
+2026-02-19 14:07:53,956 [INFO] spark_job - Candle #8 | close=$65855.67 | ticks=462 | score=0.0000 | anomaly=False | total=0
+2026-02-19 14:08:53,857 [INFO] spark_job - Candle closed | open=65855.67 high=65891.92 low=65840.40 close=65885.98 volume=9.2561 ticks=371
+2026-02-19 14:08:53,980 [INFO] spark_job - Candle #9 | close=$65885.98 | ticks=371 | score=0.0000 | anomaly=False | total=0
+2026-02-19 16:00:23,843 [INFO] spark_job - Starting V5 stream processor (1-minute candle mode)...
+2026-02-19 16:00:23,936 [INFO] spark_job - Postgres table 'btc_scored_candles' ready
+2026-02-19 16:00:24,622 [INFO] spark_job - Scaler loaded from /app/model/scaler.pkl
+2026-02-19 16:00:24,624 [INFO] spark_job - Loading model from MLflow: models:/btc-anomaly-classifier/Production
+2026-02-19 16:00:26,765 [INFO] spark_job - MLflow model loaded successfully
+2026-02-19 16:00:26,771 [INFO] spark_job - Threshold: 0.7248 | Model: random_forest
+2026-02-19 16:00:26,797 [INFO] spark_job - Subscribed to Kafka: btc-ticks
+2026-02-19 16:01:26,840 [INFO] spark_job - Candle closed | open=66350.98 high=66367.49 low=66269.62 close=66274.18 volume=7.9152 ticks=965
+2026-02-19 16:01:26,954 [INFO] spark_job - Candle #1 | close=$66274.18 | ticks=965 | score=0.0000 | anomaly=False | total=0
+2026-02-19 16:02:26,933 [INFO] spark_job - Candle closed | open=66274.18 high=66283.21 low=66186.89 close=66207.88 volume=24.7510 ticks=1723
+2026-02-19 16:02:27,011 [INFO] spark_job - Candle #2 | close=$66207.88 | ticks=1723 | score=0.0000 | anomaly=False | total=0
+2026-02-19 16:03:27,266 [INFO] spark_job - Candle closed | open=66207.87 high=66214.00 low=66096.02 close=66147.98 volume=15.8665 ticks=1331
+2026-02-19 16:03:27,324 [INFO] spark_job - Candle #3 | close=$66147.98 | ticks=1331 | score=0.0000 | anomaly=False | total=0
+2026-02-19 16:04:27,289 [INFO] spark_job - Candle closed | open=66145.97 high=66145.98 low=66099.61 close=66117.09 volume=9.8395 ticks=949
+2026-02-19 16:04:27,337 [INFO] spark_job - Candle #4 | close=$66117.09 | ticks=949 | score=0.0000 | anomaly=False | total=0
+2026-02-19 16:05:27,292 [INFO] spark_job - Candle closed | open=66116.00 high=66132.70 low=66050.01 close=66117.83 volume=26.5972 ticks=1526
+2026-02-19 16:05:27,349 [INFO] spark_job - Candle #5 | close=$66117.83 | ticks=1526 | score=0.0000 | anomaly=False | total=0
+2026-02-19 16:06:27,364 [INFO] spark_job - Candle closed | open=66117.83 high=66141.73 low=66012.72 close=66036.01 volume=14.6540 ticks=1287
+2026-02-19 16:06:27,427 [INFO] spark_job - Candle #6 | close=$66036.01 | ticks=1287 | score=0.0000 | anomaly=False | total=0
+2026-02-19 16:07:27,378 [INFO] spark_job - Candle closed | open=66033.30 high=66066.01 low=65850.00 close=65863.99 volume=25.0767 ticks=1909
+2026-02-19 16:07:27,440 [INFO] spark_job - Candle #7 | close=$65863.99 | ticks=1909 | score=0.0000 | anomaly=False | total=0
+2026-02-19 16:08:27,395 [INFO] spark_job - Candle closed | open=65860.03 high=66024.36 low=65850.00 close=66021.34 volume=24.4099 ticks=1708
+2026-02-19 16:08:27,431 [INFO] spark_job - Candle #8 | close=$66021.34 | ticks=1708 | score=0.0000 | anomaly=False | total=0
+2026-02-19 16:09:27,404 [INFO] spark_job - Candle closed | open=66021.34 high=66102.00 low=66006.00 close=66096.59 volume=8.2648 ticks=788
+2026-02-19 16:09:27,510 [INFO] spark_job - Candle #9 | close=$66096.59 | ticks=788 | score=0.0000 | anomaly=False | total=0
+2026-02-19 16:10:28,305 [INFO] spark_job - Candle closed | open=66098.60 high=66165.28 low=66081.55 close=66117.66 volume=10.9936 ticks=674
+2026-02-19 16:10:28,346 [INFO] spark_job - Candle #10 (timeout) | close=$66117.66 | score=0.0000 | anomaly=False | total=0
+2026-02-19 16:11:28,372 [INFO] spark_job - Candle closed | open=66119.60 high=66143.98 low=66038.01 close=66046.86 volume=9.9495 ticks=775
+2026-02-19 16:11:28,413 [INFO] spark_job - Candle #11 | close=$66046.86 | ticks=775 | score=0.0000 | anomaly=False | total=0
+2026-02-19 16:12:28,417 [INFO] spark_job - Candle closed | open=66046.86 high=66081.54 low=65985.24 close=66021.98 volume=14.2257 ticks=1165
+2026-02-19 16:12:28,471 [INFO] spark_job - Candle #12 | close=$66021.98 | ticks=1165 | score=0.0000 | anomaly=False | total=0
+2026-02-19 16:13:28,853 [INFO] spark_job - Candle closed | open=66021.98 high=66132.70 low=65995.69 close=66130.01 volume=27.0423 ticks=1831
+2026-02-19 16:13:28,916 [INFO] spark_job - Candle #13 | close=$66130.01 | ticks=1831 | score=0.0000 | anomaly=False | total=0
+2026-02-19 16:14:29,398 [INFO] spark_job - Candle closed | open=66130.01 high=66133.62 low=66079.65 close=66092.09 volume=5.4021 ticks=498
+2026-02-19 16:14:29,475 [INFO] spark_job - Candle #14 | close=$66092.09 | ticks=498 | score=0.0000 | anomaly=False | total=0
+2026-02-19 16:15:43,929 [INFO] spark_job - Candle closed | open=66092.02 high=66132.75 low=66062.02 close=66129.03 volume=5.7453 ticks=508
+2026-02-19 16:15:46,538 [INFO] spark_job - Candle #15 (timeout) | close=$66129.03 | score=0.0000 | anomaly=False | total=0

@@ -1,0 +1,139 @@
+{
+  "title": "BTC Anomaly Detection — V5",
+  "uid": "btc-anomaly-v5",
+  "timezone": "utc",
+  "refresh": "10s",
+  "schemaVersion": 36,
+  "panels": [
+    {
+      "id": 1,
+      "title": "BTC Price (1-min candles)",
+      "type": "timeseries",
+      "gridPos": {"h": 8, "w": 24, "x": 0, "y": 0},
+      "datasource": {"type": "postgres", "uid": "btc-postgres"},
+      "targets": [{"rawSql": "SELECT candle_time AS time, close FROM btc_scored_candles WHERE candle_time >= NOW() - INTERVAL '3 hours' ORDER BY candle_time", "format": "time_series", "refId": "A"}]
+    },
+    {
+      "id": 2,
+      "title": "Anomaly Points",
+      "type": "timeseries",
+      "gridPos": {"h": 8, "w": 24, "x": 0, "y": 8},
+      "datasource": {"type": "postgres", "uid": "btc-postgres"},
+      "targets": [{"rawSql": "SELECT candle_time AS time, close FROM btc_scored_candles WHERE candle_time >= NOW() - INTERVAL '3 hours' AND is_anomaly = true ORDER BY candle_time", "format": "time_series", "refId": "A"}]
+    },
+    {
+      "id": 3,
+      "title": "Model F1 Score",
+      "type": "stat",
+      "gridPos": {"h": 4, "w": 4, "x": 0, "y": 16},
+      "datasource": {"type": "postgres", "uid": "btc-postgres"},
+      "options": {"reduceOptions": {"calcs": ["lastNotNull"]}, "colorMode": "background"},
+      "fieldConfig": {"defaults": {"decimals": 4, "thresholds": {"steps": [{"color": "red", "value": 0}, {"color": "yellow", "value": 0.7}, {"color": "green", "value": 0.85}]}}},
+      "targets": [{"rawSql": "SELECT trained_at AS time, f1 AS value FROM model_runs ORDER BY trained_at DESC LIMIT 1", "format": "table", "refId": "A"}]
+    },
+    {
+      "id": 4,
+      "title": "Precision",
+      "type": "stat",
+      "gridPos": {"h": 4, "w": 4, "x": 4, "y": 16},
+      "datasource": {"type": "postgres", "uid": "btc-postgres"},
+      "options": {"reduceOptions": {"calcs": ["lastNotNull"]}, "colorMode": "background"},
+      "fieldConfig": {"defaults": {"decimals": 4, "thresholds": {"steps": [{"color": "red", "value": 0}, {"color": "yellow", "value": 0.7}, {"color": "green", "value": 0.85}]}}},
+      "targets": [{"rawSql": "SELECT trained_at AS time, precision AS value FROM model_runs ORDER BY trained_at DESC LIMIT 1", "format": "table", "refId": "A"}]
+    },
+    {
+      "id": 5,
+      "title": "Recall",
+      "type": "stat",
+      "gridPos": {"h": 4, "w": 4, "x": 8, "y": 16},
+      "datasource": {"type": "postgres", "uid": "btc-postgres"},
+      "options": {"reduceOptions": {"calcs": ["lastNotNull"]}, "colorMode": "background"},
+      "fieldConfig": {"defaults": {"decimals": 4, "thresholds": {"steps": [{"color": "red", "value": 0}, {"color": "yellow", "value": 0.7}, {"color": "green", "value": 0.85}]}}},
+      "targets": [{"rawSql": "SELECT trained_at AS time, recall AS value FROM model_runs ORDER BY trained_at DESC LIMIT 1", "format": "table", "refId": "A"}]
+    },
+    {
+      "id": 6,
+      "title": "ROC-AUC",
+      "type": "stat",
+      "gridPos": {"h": 4, "w": 4, "x": 12, "y": 16},
+      "datasource": {"type": "postgres", "uid": "btc-postgres"},
+      "options": {"reduceOptions": {"calcs": ["lastNotNull"]}, "colorMode": "background"},
+      "fieldConfig": {"defaults": {"decimals": 4, "thresholds": {"steps": [{"color": "red", "value": 0}, {"color": "yellow", "value": 0.8}, {"color": "green", "value": 0.9}]}}},
+      "targets": [{"rawSql": "SELECT trained_at AS time, roc_auc AS value FROM model_runs ORDER BY trained_at DESC LIMIT 1", "format": "table", "refId": "A"}]
+    },
+    {
+      "id": 7,
+      "title": "PR-AUC",
+      "type": "stat",
+      "gridPos": {"h": 4, "w": 4, "x": 16, "y": 16},
+      "datasource": {"type": "postgres", "uid": "btc-postgres"},
+      "options": {"reduceOptions": {"calcs": ["lastNotNull"]}, "colorMode": "background"},
+      "fieldConfig": {"defaults": {"decimals": 4, "thresholds": {"steps": [{"color": "red", "value": 0}, {"color": "yellow", "value": 0.5}, {"color": "green", "value": 0.7}]}}},
+      "targets": [{"rawSql": "SELECT trained_at AS time, pr_auc AS value FROM model_runs ORDER BY trained_at DESC LIMIT 1", "format": "table", "refId": "A"}]
+    },
+    {
+      "id": 8,
+      "title": "Candles Last Hour",
+      "type": "stat",
+      "gridPos": {"h": 4, "w": 4, "x": 0, "y": 20},
+      "datasource": {"type": "postgres", "uid": "btc-postgres"},
+      "targets": [{"rawSql": "SELECT COUNT(*) AS value FROM btc_scored_candles WHERE candle_time >= NOW() - INTERVAL '1 hour'", "format": "table", "refId": "A"}]
+    },
+    {
+      "id": 9,
+      "title": "Anomalies Last Hour",
+      "type": "stat",
+      "gridPos": {"h": 4, "w": 4, "x": 4, "y": 20},
+      "datasource": {"type": "postgres", "uid": "btc-postgres"},
+      "targets": [{"rawSql": "SELECT COUNT(*) AS value FROM btc_scored_candles WHERE candle_time >= NOW() - INTERVAL '1 hour' AND is_anomaly = true", "format": "table", "refId": "A"}]
+    },
+    {
+      "id": 10,
+      "title": "Confusion Matrix — Latest Model",
+      "type": "table",
+      "gridPos": {"h": 4, "w": 8, "x": 8, "y": 20},
+      "datasource": {"type": "postgres", "uid": "btc-postgres"},
+      "targets": [{"rawSql": "SELECT model_name, tp, fp, tn, fn, threshold FROM model_runs ORDER BY trained_at DESC LIMIT 1", "format": "table", "refId": "A"}]
+    },
+    {
+      "id": 11,
+      "title": "Z-Score",
+      "type": "timeseries",
+      "gridPos": {"h": 8, "w": 12, "x": 0, "y": 24},
+      "datasource": {"type": "postgres", "uid": "btc-postgres"},
+      "targets": [{"rawSql": "SELECT candle_time AS time, z_score FROM btc_scored_candles WHERE candle_time >= NOW() - INTERVAL '3 hours' ORDER BY candle_time", "format": "time_series", "refId": "A"}]
+    },
+    {
+      "id": 12,
+      "title": "Anomaly Score",
+      "type": "timeseries",
+      "gridPos": {"h": 8, "w": 12, "x": 12, "y": 24},
+      "datasource": {"type": "postgres", "uid": "btc-postgres"},
+      "targets": [{"rawSql": "SELECT candle_time AS time, anomaly_score FROM btc_scored_candles WHERE candle_time >= NOW() - INTERVAL '3 hours' ORDER BY candle_time", "format": "time_series", "refId": "A"}]
+    },
+    {
+      "id": 13,
+      "title": "Volume Spike",
+      "type": "timeseries",
+      "gridPos": {"h": 8, "w": 12, "x": 0, "y": 32},
+      "datasource": {"type": "postgres", "uid": "btc-postgres"},
+      "targets": [{"rawSql": "SELECT candle_time AS time, volume_spike FROM btc_scored_candles WHERE candle_time >= NOW() - INTERVAL '3 hours' ORDER BY candle_time", "format": "time_series", "refId": "A"}]
+    },
+    {
+      "id": 14,
+      "title": "Model F1 Over Time",
+      "type": "timeseries",
+      "gridPos": {"h": 8, "w": 12, "x": 12, "y": 32},
+      "datasource": {"type": "postgres", "uid": "btc-postgres"},
+      "targets": [{"rawSql": "SELECT trained_at AS time, f1 FROM model_runs ORDER BY trained_at", "format": "time_series", "refId": "A"}]
+    },
+    {
+      "id": 15,
+      "title": "Recent Anomalies",
+      "type": "table",
+      "gridPos": {"h": 8, "w": 24, "x": 0, "y": 40},
+      "datasource": {"type": "postgres", "uid": "btc-postgres"},
+      "targets": [{"rawSql": "SELECT candle_time, close, z_score, anomaly_score, model_version FROM btc_scored_candles WHERE is_anomaly = true AND candle_time >= NOW() - INTERVAL '3 hours' ORDER BY candle_time DESC LIMIT 20", "format": "table", "refId": "A"}]
+    }
+  ]
+}
